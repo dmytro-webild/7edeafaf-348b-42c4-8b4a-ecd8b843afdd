@@ -37,11 +37,11 @@ export default function HomePage() {
           }}
           images={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/shiny-background-with-big-table_1203-1054.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/shiny-background-with-big-table_1203-1054.jpg?_wi=3",
               imageAlt: "Shiny background with a big table"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/pouring-milk-mix-latte-coffee-art_1232-2146.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/pouring-milk-mix-latte-coffee-art_1232-2146.jpg?_wi=3",
               imageAlt: "Pouring milk to mix Latte Coffee art"
             },
             {
@@ -49,15 +49,15 @@ export default function HomePage() {
               imageAlt: "Women talking"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/male-model-with-curly-hair-sitting-table_23-2148760699.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/male-model-with-curly-hair-sitting-table_23-2148760699.jpg?_wi=3",
               imageAlt: "Male model with curly hair sitting on the table"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/hot-matcha-latte_1339-4137.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/hot-matcha-latte_1339-4137.jpg?_wi=2",
               imageAlt: "hot matcha latte"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/autumn-window-scene-with-falling-leaves_23-2152022065.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/autumn-window-scene-with-falling-leaves_23-2152022065.jpg?_wi=2",
               imageAlt: "Autumn window scene with falling leaves"
             },
             {
@@ -205,7 +205,7 @@ export default function HomePage() {
             {
               title: "All-Day Gewan Brunch",
               description: "Artisanal golden halloumi bagels and delicate desserts served from morning to midnight with door valet service.",
-              imageSrc: "https://img.b2bpic.net/free-photo/shiny-background-with-big-table_1203-1054.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/shiny-background-with-big-table_1203-1054.jpg?_wi=4",
               imageAlt: "Shiny background with a big table",
               button: {
                 text: "Visit us",
