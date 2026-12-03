@@ -134,22 +134,22 @@ export default function HomePage() {
               icon: Coffee,
               title: "Pour-over bar",
               description: "V60 station with precision brewing and glass carafes.",
-              imageSrc: "photo://specialty v60 pour over brewing carafe",
-              imageAlt: "V60 pour over brewing station with glass carafe"
+              imageSrc: "https://img.b2bpic.net/free-photo/coffee-machine-beans-assortment_23-2148551572.jpg",
+              imageAlt: "Coffee machine and beans assortment"
             },
             {
               icon: Layers,
               title: "Marble espresso bar",
               description: "Deep charcoal marble counter framed by warm ambient lighting.",
-              imageSrc: "photo://dark marble cafe espresso counter",
-              imageAlt: "Charcoal marble espresso bar counter"
+              imageSrc: "https://img.b2bpic.net/free-photo/young-attractive-woman-striped-trench-coat-happily-talking-cellphone-sitting-near-big-window-while-spending-time-modern-cafe_574295-4851.jpg",
+              imageAlt: "Young attractive woman in striped trench coat happily talking on cellphone sitting near big window while spending time i"
             },
             {
               icon: Sparkles,
               title: "Matcha and latte craft",
               description: "Hand-whisked ceremonial matcha and specialty espresso beverages.",
-              imageSrc: "photo://iced matcha latte glass cup",
-              imageAlt: "Iced matcha latte glass on marble counter"
+              imageSrc: "https://img.b2bpic.net/free-photo/hot-green-tea-glass-with-cream-topped-with-green-tea-decorated-with-green-tea-powder_1150-23335.jpg",
+              imageAlt: "Hot green tea in a glass with cream topped with green tea, decorated with green tea powder."
             },
             {
               icon: Moon,
@@ -162,8 +162,8 @@ export default function HomePage() {
               icon: Droplets,
               title: "Custom coffee service",
               description: "Freshly roasted single-origin espresso and slow pour-overs.",
-              imageSrc: "photo://specialty coffee glass carafe",
-              imageAlt: "Specialty coffee carafe and glass"
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-ready-be-served-coffee-with-sugar_23-2148464004.jpg",
+              imageAlt: "Close-up ready to be served coffee with sugar"
             },
             {
               icon: Flame,
@@ -195,8 +195,8 @@ export default function HomePage() {
             {
               title: "Ceremonial Matcha & Teas",
               description: "Whisked premium ceremonial grade matcha, signature collage matcha floats, and refreshing herbal tea infusions.",
-              imageSrc: "photo://ceremonial matcha whisk green tea bowl",
-              imageAlt: "Ceremonial matcha whisk and green tea bowl",
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-bamboo-whisk-plate-with-copy-space_23-2148378854.jpg",
+              imageAlt: "Close-up of bamboo whisk on plate with copy space",
               button: {
                 text: "Explore drinks",
                 href: "#pricing"
@@ -205,8 +205,8 @@ export default function HomePage() {
             {
               title: "All-Day Gewan Brunch",
               description: "Artisanal golden halloumi bagels and delicate desserts served from morning to midnight with door valet service.",
-              imageSrc: "photo://artisanal halloumi bagel brunch plate",
-              imageAlt: "Artisanal halloumi bagel brunch plate",
+              imageSrc: "https://img.b2bpic.net/free-photo/small-business-items-serving-coffee_23-2149458023.jpg",
+              imageAlt: "artisanal halloumi bagel brunch plate",
               button: {
                 text: "Visit us",
                 href: "#footer"
