@@ -77,50 +77,7 @@ export default function HomePage() {
           tag="The Menu"
           title="Crafted drinks"
           titleMuted="and all-day plates."
-          primaryButton={{
-            text: "Get Directions",
-            href: "#footer"
-          }}
-          items={[
-            {
-              title: "Coffee Menu",
-              price: "QAR 28 – 45",
-              unit: "per drink",
-              description: "V60 pour-over, Spanish Latte, and Salvadorian Cortado brewed fresh daily.",
-              features: [
-                "V60 pour-over bar",
-                "Precision extraction",
-                "Spanish Latte",
-                "Salvadorian Cortado"
-              ]
-            },
-            {
-              title: "Matcha Bar",
-              price: "QAR 32 – 50",
-              unit: "per drink",
-              description: "Collage Matcha, Raspberry Float, and complete ceremonial latte and tea service.",
-              features: [
-                "Artisan matcha whisking",
-                "Collage Matcha float",
-                "Raspberry Float",
-                "Latte and tea service"
-              ],
-              featured: true,
-              badge: "Signature Craft"
-            },
-            {
-              title: "All-Day Brunch",
-              price: "QAR 45 – 85",
-              unit: "per plate",
-              description: "Golden Halloumi Bagel, Coconut Sponge Cake, and decadent Molten Cake.",
-              features: [
-                "Golden Halloumi Bagel",
-                "Coconut Sponge Cake",
-                "Molten Chocolate Cake",
-                "Served all day"
-              ]
-            }
-          ]}
+          description="Explore our complete selection of specialty coffee, ceremonial matcha, savory dishes, and artisanal desserts."
         />
       </div>
 
