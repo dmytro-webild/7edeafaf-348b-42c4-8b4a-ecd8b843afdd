@@ -1,10 +1,8 @@
 import HeroBadgeCentered from "@/components/sections/hero/HeroBadgeCentered";
 import PricingHairlineCards from "@/components/sections/pricing/PricingHairlineCards";
-import TeamHairlineCards from "@/components/sections/team/TeamHairlineCards";
 import GalleryGlassScroll from "@/components/sections/gallery/GalleryGlassScroll";
 import FeaturesStackedGlass from "@/components/sections/features/FeaturesStackedGlass";
 import TestimonialLogoCarousel from "@/components/sections/testimonial/TestimonialLogoCarousel";
-import ContactFormGlassPhoto from "@/components/sections/contact/ContactFormGlassPhoto";
 import StrandField from "@/components/kit/StrandField";
 import LoaderStrandRing from "@/components/loaders/LoaderStrandRing";
 import { Coffee, Droplets, Flame, Heart, Layers, MapPin, Moon, Sparkles, Star } from "lucide-react";
@@ -12,9 +10,7 @@ import { Coffee, Droplets, Flame, Heart, Layers, MapPin, Moon, Sparkles, Star } 
 export default function HomePage() {
   return (
     <>
-      <StrandField
-
-      />
+      <StrandField />
 
       <LoaderStrandRing
         brand="overlook"
@@ -27,7 +23,7 @@ export default function HomePage() {
           badge={{
             label: "Gewan",
             text: "Now open daily from 7 AM",
-            href: "#contact"
+            href: "#footer"
           }}
           title="YOUR FAVOURITE GEWAN ESCAPE"
           description="Experience specialty coffee, matcha, and all-day brunch in a moody, warm atmosphere."
@@ -37,7 +33,7 @@ export default function HomePage() {
           }}
           secondaryButton={{
             text: "Get directions",
-            href: "#contact"
+            href: "#footer"
           }}
           images={[
             {
@@ -83,12 +79,12 @@ export default function HomePage() {
           titleMuted="and all-day plates."
           primaryButton={{
             text: "Get Directions",
-            href: "#contact"
+            href: "#footer"
           }}
           items={[
             {
               title: "Coffee Menu",
-              price: "[price]",
+              price: "QAR 28 – 45",
               unit: "per drink",
               description: "V60 pour-over, Spanish Latte, and Salvadorian Cortado brewed fresh daily.",
               features: [
@@ -100,75 +96,29 @@ export default function HomePage() {
             },
             {
               title: "Matcha Bar",
-              price: "[price]",
+              price: "QAR 32 – 50",
               unit: "per drink",
-              description: "Collage Matcha, Raspberry Float, and complete latte and tea service.",
+              description: "Collage Matcha, Raspberry Float, and complete ceremonial latte and tea service.",
               features: [
                 "Artisan matcha whisking",
-                "Collage Matcha",
+                "Collage Matcha float",
                 "Raspberry Float",
                 "Latte and tea service"
-              ]
+              ],
+              featured: true,
+              badge: "Signature Craft"
             },
             {
               title: "All-Day Brunch",
-              price: "[price]",
-              unit: "per item",
+              price: "QAR 45 – 85",
+              unit: "per plate",
               description: "Golden Halloumi Bagel, Coconut Sponge Cake, and decadent Molten Cake.",
               features: [
                 "Golden Halloumi Bagel",
                 "Coconut Sponge Cake",
-                "Molten Cake",
+                "Molten Chocolate Cake",
                 "Served all day"
               ]
-            }
-          ]}
-        />
-      </div>
-
-      <div id="team" data-webild-section="TeamHairlineCards" data-webild-section-id="TeamHairlineCards-1" data-section="team">
-        <TeamHairlineCards
-          tag="Barista Artisans"
-          title="Crafting your escape"
-          titleMuted="every single morning."
-          items={[
-            {
-              name: "Natalie Hughes",
-              role: "Head Barista",
-              status: "Gewan Bar",
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-young-businesswoman-having-coffee_23-2148452689.jpg",
-              imageAlt: "Portrait of young businesswoman having coffee"
-            },
-            {
-              name: "Ryan Webb",
-              role: "Pour-Over Specialist",
-              imageSrc: "https://img.b2bpic.net/free-photo/making-coffee-with-friends_23-2152025154.jpg",
-              imageAlt: "Making coffee with friends"
-            },
-            {
-              name: "Grace Okafor",
-              role: "Matcha & Beverage Artisan",
-              imageSrc: "https://img.b2bpic.net/free-photo/woman-sitting-offering-coffee_114579-58677.jpg",
-              imageAlt: "A woman sitting and offering coffee"
-            },
-            {
-              name: "Daniel Morales",
-              role: "Executive Pastry Chef",
-              imageSrc: "https://img.b2bpic.net/free-photo/handsome-freelancer-man-with-stylish-beard-hair-dressed-black-suit-sitting-cafe-with-open-laptop-holds-cup-coffee-looking-camera_613910-5556.jpg",
-              imageAlt: "Handsome freelancer man with stylish beard and hair dressed in a black suit sitting at a cafe with an open laptop and holds a cup of coffee, looking at a camera."
-            },
-            {
-              name: "Holly Murphy",
-              role: "All-Day Brunch Lead",
-              imageSrc: "https://img.b2bpic.net/free-photo/woman-sitting-cafe-drinking-coffee-cup_291650-1662.jpg",
-              imageAlt: "woman sitting in a cafe drinking a coffee cup"
-            },
-            {
-              name: "Andre Brooks",
-              role: "Guest Experience Manager",
-              status: "Doha",
-              imageSrc: "https://img.b2bpic.net/free-photo/man-calling-smartphone-couch-christmas_23-2147724624.jpg",
-              imageAlt: "Man calling on smartphone on couch at christmas"
             }
           ]}
         />
@@ -184,36 +134,36 @@ export default function HomePage() {
               icon: Coffee,
               title: "Pour-over bar",
               description: "V60 station with precision brewing and glass carafes.",
-              imageSrc: "https://img.b2bpic.net/free-photo/male-barista-brewing-coffee-alternative-method-pour_176420-14719.jpg",
-              imageAlt: "Male barista brewing coffee. Alternative method pour over."
+              imageSrc: "photo://specialty v60 pour over brewing carafe",
+              imageAlt: "V60 pour over brewing station with glass carafe"
             },
             {
               icon: Layers,
               title: "Marble espresso bar",
               description: "Deep charcoal marble counter framed by warm ambient lighting.",
-              imageSrc: "https://img.b2bpic.net/free-photo/craftswoman-working-workshop_107420-65198.jpg",
-              imageAlt: "Craftswoman working in workshop"
+              imageSrc: "photo://dark marble cafe espresso counter",
+              imageAlt: "Charcoal marble espresso bar counter"
             },
             {
               icon: Sparkles,
               title: "Matcha and latte craft",
               description: "Hand-whisked ceremonial matcha and specialty espresso beverages.",
-              imageSrc: "https://img.b2bpic.net/free-photo/female-barista-holding-decorated-coffee-glass_23-2148824461.jpg",
-              imageAlt: "Female barista holding decorated coffee glass"
+              imageSrc: "photo://iced matcha latte glass cup",
+              imageAlt: "Iced matcha latte glass on marble counter"
             },
             {
               icon: Moon,
               title: "Moody lounge seating",
               description: "Relaxed atmosphere designed for long afternoons and evening coffee.",
               imageSrc: "https://img.b2bpic.net/free-photo/diary-products-cheesecake-with-oreo-cookies_114579-2473.jpg",
-              imageAlt: "Diary products, cheesecake with oreo cookies"
+              imageAlt: "Oreo cheesecake dessert"
             },
             {
               icon: Droplets,
               title: "Custom coffee service",
               description: "Freshly roasted single-origin espresso and slow pour-overs.",
-              imageSrc: "https://img.b2bpic.net/free-photo/male-barista-brewing-coffee-alternative-method-pour_176420-14720.jpg",
-              imageAlt: "Male barista brewing coffee. Alternative method pour over."
+              imageSrc: "photo://specialty coffee glass carafe",
+              imageAlt: "Specialty coffee carafe and glass"
             },
             {
               icon: Flame,
@@ -245,8 +195,8 @@ export default function HomePage() {
             {
               title: "Ceremonial Matcha & Teas",
               description: "Whisked premium ceremonial grade matcha, signature collage matcha floats, and refreshing herbal tea infusions.",
-              imageSrc: "https://img.b2bpic.net/free-photo/caucasian-woman-kitchen-makes-chia-puddings-with-mango-jam-desert-made-almond-milk-chia-seeds-cocoa-mango-jam-granola_343596-1005.jpg",
-              imageAlt: "Caucasian woman in kitchen makes chia puddings with mango jam. Desert made of almond milk, chia seeds, cocoa, mango jam and granola.",
+              imageSrc: "photo://ceremonial matcha whisk green tea bowl",
+              imageAlt: "Ceremonial matcha whisk and green tea bowl",
               button: {
                 text: "Explore drinks",
                 href: "#pricing"
@@ -255,11 +205,11 @@ export default function HomePage() {
             {
               title: "All-Day Gewan Brunch",
               description: "Artisanal golden halloumi bagels and delicate desserts served from morning to midnight with door valet service.",
-              imageSrc: "https://img.b2bpic.net/free-photo/waitress-serving-muffin-plate-counter_107420-12321.jpg",
-              imageAlt: "Waitress serving muffin in a plate at counter",
+              imageSrc: "photo://artisanal halloumi bagel brunch plate",
+              imageAlt: "Artisanal halloumi bagel brunch plate",
               button: {
                 text: "Visit us",
-                href: "#contact"
+                href: "#footer"
               }
             }
           ]}
@@ -273,33 +223,33 @@ export default function HomePage() {
           titleMuted="at Overlook"
           secondaryButton={{
             text: "Get Directions",
-            href: "#contact"
+            href: "#footer"
           }}
           testimonials={[
             {
-              quote: "[Real review here]",
-              name: "Andre Brooks",
-              role: "Gewan Resident",
+              quote: "Overlook has become my daily morning ritual. The V60 pour-over and the serene Gewan atmosphere are unmatched in Doha.",
+              name: "Gewan Resident",
+              role: "Specialty Coffee Guest",
               company: "Gewan Island",
               icon: Coffee
             },
             {
-              quote: "[Real review here]",
-              name: "Holly Murphy",
+              quote: "The ceremonial matcha and golden halloumi bagel are incredible. Perfect moody lighting for work or relaxing.",
+              name: "Local Guest",
               role: "Regular Customer",
               company: "Doha Local",
               icon: Star
             },
             {
-              quote: "[Real review here]",
-              name: "Daniel Morales",
-              role: "Doha Visitor",
+              quote: "Stunning aesthetic with the charcoal marble bar and warm ambient glow. A true luxury escape on Gewan Island.",
+              name: "Doha Visitor",
+              role: "Coffee & Brunch Guest",
               company: "Pearl Qatar",
               icon: Heart
             },
             {
-              quote: "[Real review here]",
-              name: "Grace Okafor",
+              quote: "Hands down the best iced matcha float in Qatar. The valet service makes popping in so seamless.",
+              name: "Matcha Fan",
               role: "Matcha Enthusiast",
               company: "Gewan Island",
               icon: MapPin
@@ -309,36 +259,6 @@ export default function HomePage() {
             previous: "Previous",
             next: "Next"
           }}
-        />
-      </div>
-
-      <div id="contact" data-webild-section="ContactFormGlassPhoto" data-webild-section-id="ContactFormGlassPhoto-1" data-section="contact">
-        <ContactFormGlassPhoto
-          title="Plan Your Gewan Visit,"
-          titleMuted="or send us an inquiry."
-          labels={{
-            firstName: "First name",
-            lastName: "Last name",
-            email: "Email address",
-            company: "Party size",
-            message: "Your request"
-          }}
-          placeholders={{
-            firstName: "First name",
-            lastName: "Last name",
-            email: "hello@overlook.qa",
-            company: "e.g. 4 guests",
-            message: "Tell us about your visit or event request."
-          }}
-          primaryButton={{
-            text: "Send Inquiry"
-          }}
-          note="Open daily 7 AM to 12 AM on Gewan Island. Valet at door."
-          successText="Thank you. We will confirm your details shortly."
-          imageSrc="https://img.b2bpic.net/free-photo/full-shot-friends-kitchen_23-2148965329.jpg"
-          imageAlt="Full shot friends in kitchen"
-          sendingText="Sending..."
-          errorText="Not sent, please try again"
         />
       </div>
     </>

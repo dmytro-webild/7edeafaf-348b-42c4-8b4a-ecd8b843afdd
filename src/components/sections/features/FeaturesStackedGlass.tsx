@@ -28,22 +28,22 @@ const DEFAULT_ITEMS: StackedGlassItem[] = [
   {
     title: "Mapped in a week",
     description: "Tell us how the work moves today. We write it down and plan what to fix first.",
-    imageSrc: "https://storage.googleapis.com/webild/default/templates/creative-portfolio/contact.webp",
-    imageAlt: "Man working on a laptop",
+    imageSrc: "https://img.b2bpic.net/free-photo/small-business-items-serving-coffee_23-2149458023.jpg",
+    imageAlt: "Coffee brewing station",
     button: { text: "Learn more", href: "#process" },
   },
   {
     title: "Built around your tools",
     description: "Your CRM, inbox, calendar and books finally share the same facts.",
-    imageSrc: "https://storage.googleapis.com/webild/default/templates/creative-portfolio/product-design.webp",
-    imageAlt: "Designer sketching layouts",
+    imageSrc: "https://img.b2bpic.net/free-photo/cup-coffee-wooden-table-caf_23-2147893065.jpg",
+    imageAlt: "Cup of coffee on wooden table",
     button: { text: "Learn more", href: "#process" },
   },
   {
     title: "Run and looked after",
     description: "Everything keeps running, and we keep an eye on it so nothing quietly breaks.",
-    imageSrc: "https://storage.googleapis.com/webild/default/templates/creative-portfolio/website.webp",
-    imageAlt: "Person at a desk with a big screen",
+    imageSrc: "https://img.b2bpic.net/free-photo/high-angle-coffee-filter_23-2148523009.jpg",
+    imageAlt: "Coffee brewing in a filter",
     button: { text: "Learn more", href: "#process" },
   },
 ];
