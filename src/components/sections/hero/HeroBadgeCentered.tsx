@@ -24,10 +24,10 @@ type HeroBadgeCenteredProps = {
 };
 
 const DEFAULT_IMAGES: HeroImage[] = [
-  { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-1.webp", imageAlt: "Product screen on a laptop" },
-  { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-3.webp", imageAlt: "Website page on a display" },
-  { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-4.webp", imageAlt: "App screens side by side" },
-  { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-7.webp", imageAlt: "Dashboard on a screen" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/travellers-looking-social-media_482257-79689.jpg", imageAlt: "Travellers looking on social media" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/high-angle-delicious-cinnamon-rolls-concept_23-2148779701.jpg", imageAlt: "High angle of delicious cinnamon rolls concept" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/person-reading-book-cafe_23-2150064761.jpg", imageAlt: "Person reading a book in a cafe" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/green-matcha-tea-still-life_23-2150769014.jpg", imageAlt: "Green matcha tea still life" },
   { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-8.webp", imageAlt: "Product page in a browser" },
   { imageSrc: "https://storage.googleapis.com/webild/default/templates/web-agency-2/projectnew1.webp", imageAlt: "Project screens on a desk" },
   { imageSrc: "https://storage.googleapis.com/webild/default/templates/web-agency-2/projectnew2.webp", imageAlt: "Website layout in close up" },

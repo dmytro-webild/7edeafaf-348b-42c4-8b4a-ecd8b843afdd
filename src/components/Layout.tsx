@@ -16,28 +16,28 @@ export default function Layout() {
               href: "#pricing"
             },
             {
-              name: "About",
-              href: "#team"
-            },
-            {
               name: "Gallery",
               href: "#product"
             },
             {
-              name: "Visit",
-              href: "#contact"
+              name: "Experience",
+              href: "#services"
+            },
+            {
+              name: "Reviews",
+              href: "#testimonial"
             }
           ]}
           primaryButton={{
             text: "Get Directions",
-            href: "#contact"
+            href: "#footer"
           }}
         />
       </header>
       <main className="flex-grow" data-button="default" data-card="glass" data-pattern="none">
         <Outlet />
       </main>
-      <footer data-webild-section="Footer" data-section="footer">
+      <footer id="footer" data-webild-section="Footer" data-section="footer">
         <FooterQuietColumns
           brand="overlook"
           brandIcon={Coffee}
@@ -48,7 +48,7 @@ export default function Layout() {
               items: [
                 {
                   label: "Building 8 Zone, 66 St 301, Gewan Island, Doha",
-                  href: "#contact"
+                  href: "#footer"
                 },
                 {
                   label: "+974 7770 8072",
@@ -56,7 +56,7 @@ export default function Layout() {
                 },
                 {
                   label: "Daily 7 AM to 12 AM",
-                  href: "#contact"
+                  href: "#footer"
                 }
               ]
             },
@@ -77,7 +77,7 @@ export default function Layout() {
                 },
                 {
                   label: "Location & Hours",
-                  href: "#contact"
+                  href: "#footer"
                 }
               ]
             },
@@ -86,11 +86,11 @@ export default function Layout() {
               items: [
                 {
                   label: "Instagram @overlook.qa",
-                  href: "#"
+                  href: "https://instagram.com/overlook.qa"
                 },
                 {
                   label: "Get Directions",
-                  href: "#contact"
+                  href: "#footer"
                 }
               ]
             }
