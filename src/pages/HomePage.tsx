@@ -37,36 +37,36 @@ export default function HomePage() {
           }}
           images={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/small-business-items-serving-coffee_23-2149458023.jpg",
-              imageAlt: "modern marble cafe counter"
+              imageSrc: "https://img.b2bpic.net/free-photo/shiny-background-with-big-table_1203-1054.jpg",
+              imageAlt: "Shiny background with a big table"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/cup-coffee-wooden-table-caf_23-2147893065.jpg",
-              imageAlt: "cup of coffee on wooden table"
+              imageSrc: "https://img.b2bpic.net/free-photo/pouring-milk-mix-latte-coffee-art_1232-2146.jpg",
+              imageAlt: "Pouring milk to mix Latte Coffee art"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/view-coffee-cup-with-pastel-colored-background_23-2151753024.jpg",
-              imageAlt: "coffee being poured into a cup"
+              imageSrc: "https://img.b2bpic.net/free-photo/women-talking_23-2148014932.jpg",
+              imageAlt: "Women talking"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/high-angle-coffee-filter_23-2148523009.jpg",
-              imageAlt: "coffee brewing in a filter"
+              imageSrc: "https://img.b2bpic.net/free-photo/male-model-with-curly-hair-sitting-table_23-2148760699.jpg",
+              imageAlt: "Male model with curly hair sitting on the table"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/high-angle-cups-bottle-wooden-board_23-2149706070.jpg",
-              imageAlt: "coffee cups on wooden board"
+              imageSrc: "https://img.b2bpic.net/free-photo/hot-matcha-latte_1339-4137.jpg",
+              imageAlt: "hot matcha latte"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-image-professional-stainless-coffee-pot_613910-8830.jpg",
-              imageAlt: "professional stainless coffee pot"
+              imageSrc: "https://img.b2bpic.net/free-photo/autumn-window-scene-with-falling-leaves_23-2152022065.jpg",
+              imageAlt: "Autumn window scene with falling leaves"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/wall-old-historic-tables-romantic_1203-6338.jpg",
-              imageAlt: "wooden chairs and table"
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-hand-holding-cup-with-coffee_23-2148892839.jpg",
+              imageAlt: "Close up hand holding cup with coffee"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/tables-chairs-restaurant-filtered-image-processed-vinta_1232-2708.jpg",
-              imageAlt: "outdoor cafe tables and chairs"
+              imageSrc: "https://img.b2bpic.net/free-photo/high-angle-barista-frothing-milk_23-2148522975.jpg",
+              imageAlt: "High angle of barista frothing milk"
             }
           ]}
         />
@@ -155,8 +155,8 @@ export default function HomePage() {
               icon: Moon,
               title: "Moody lounge seating",
               description: "Relaxed atmosphere designed for long afternoons and evening coffee.",
-              imageSrc: "https://img.b2bpic.net/free-photo/diary-products-cheesecake-with-oreo-cookies_114579-2473.jpg",
-              imageAlt: "Oreo cheesecake dessert"
+              imageSrc: "https://img.b2bpic.net/free-photo/matcha-tea-ceremony-set_23-2152017353.jpg",
+              imageAlt: "Matcha tea ceremony set"
             },
             {
               icon: Droplets,
@@ -169,8 +169,8 @@ export default function HomePage() {
               icon: Flame,
               title: "All-day brunch tables",
               description: "Warm gathering space for artisanal dishes and fresh desserts.",
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-cups-coffee-with-wooden-background_23-2148251665.jpg",
-              imageAlt: "Top view cups of coffee with wooden background"
+              imageSrc: "https://img.b2bpic.net/free-photo/trendy-food-mini-pancake-cereal-heap-cereal-pancakes-with-berries-nuts_114579-9549.jpg",
+              imageAlt: "Trendy food - mini pancake cereal. Heap of cereal pancakes with berries and nuts."
             }
           ]}
         />
@@ -185,8 +185,8 @@ export default function HomePage() {
             {
               title: "Specialty Pour-Over & Espresso",
               description: "Single-origin V60 pour-overs and precise espresso drinks prepared on our sleek marble bar counter.",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-equipment-coffee-shop_23-2148366525.jpg",
-              imageAlt: "Close-up equipment for coffee shop",
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-male-barista-pouring-hot-water-coffee-filter_23-2148824369.jpg",
+              imageAlt: "Close-up of male barista pouring hot water over coffee filter",
               button: {
                 text: "View menu",
                 href: "#pricing"
@@ -205,8 +205,8 @@ export default function HomePage() {
             {
               title: "All-Day Gewan Brunch",
               description: "Artisanal golden halloumi bagels and delicate desserts served from morning to midnight with door valet service.",
-              imageSrc: "https://img.b2bpic.net/free-photo/small-business-items-serving-coffee_23-2149458023.jpg",
-              imageAlt: "artisanal halloumi bagel brunch plate",
+              imageSrc: "https://img.b2bpic.net/free-photo/shiny-background-with-big-table_1203-1054.jpg",
+              imageAlt: "Shiny background with a big table",
               button: {
                 text: "Visit us",
                 href: "#footer"
